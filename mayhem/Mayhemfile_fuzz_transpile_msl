@@ -1,0 +1,11 @@
+project: savantenvs/SDL_shadercross
+target: fuzz_transpile_msl
+
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_transpile_msl/testsuite
+
+cmds:
+  - cmd: /mayhem/fuzz_transpile_msl
+    libfuzzer: true
+    timeout: 5
